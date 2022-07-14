@@ -57,3 +57,5 @@ The original images and the reconstructed one
 [3] W. Cai and L. Ma, ‘Comparison of approaches based on optimization and algebraic iteration for binary tomography’, Computer Physics Communications, vol. 181, no. 12, pp. 1974–1981, Dec. 2010, doi: [10.1016/j.cpc.2010.09.004](https://doi.org/10.1016/j.cpc.2010.09.004).
 
 [4] L. Varga, P. Balázs, and A. Nagy, ‘Discrete tomographic reconstruction via adaptive weighting of gradient descents’, Computer Methods in Biomechanics and Biomedical Engineering: Imaging & Visualization, vol. 3, no. 2, pp. 101–109, Apr. 2015, doi: [10.1080/21681163.2013.853624](https://doi.org/10.1080/21681163.2013.853624).
+
+[5] Weber S., Nagy A., Schüle T., Schnörr C. and Kuba, A., ‘A Benchmark Evaluation of Large-Scale Optimization Approaches to Binary Tomography’. In: Kuba, A., Nyúl, L.G., Palágyi, K. (eds) Discrete Geometry for Computer Imagery. DGCI 2006. Lecture Notes in Computer Science, vol 4245. Springer, Berlin, Heidelberg, 206, https://doi.org/10.1007/11907350_13
