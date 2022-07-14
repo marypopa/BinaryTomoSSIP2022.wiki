@@ -42,12 +42,12 @@ The implementation was done in Python, using Numpy and Scikit-image.
 
 ## Dataset
 
-Three binary images were used as phantom, which were downloaded as .png format. Some processing was required, because of the fact that the read method creaded a three kernel. The images could be found under the .... directory.
+Three binary images were used as phantom, which were downloaded as .png format. Some processing was required, including resizing. The images could be found under the .... directory.
 
 ## Results
-For the three images, noise was also applied. The difference between the original image and the reconstructed is presented.
+For the testing purposes three images were used. The algorithm was tested on the resized images 64x64 and also some noise was applied. The difference between the original image and the reconstructed could be see in the ResultsImages directory.
 
-The accuracy for each image with the noise applied could be seen in the following table.
+The error for each image with the noise applied could be seen in the following table, where Noise1 means Gaussian noise with mean 0, and Noise3 means Gaussian noise with variance 3. 
   > <img src="https://user-images.githubusercontent.com/49620476/178984443-8dbca430-736e-4d5d-b479-3a0b7034e9fb.png" alt="image" width='500px' height='300px'>
 
 
