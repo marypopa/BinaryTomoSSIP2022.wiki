@@ -34,7 +34,7 @@ The first term ensures that we have an x satisfying the equation, at least appro
 # Approach & Results
 ## Simulated Annealing (SA)
 
-SA is a widely known method used in optimization problems. For this task, the following algorithm was used. For more details, see [].
+SA is a widely known method used in optimization problems. For this task, the following algorithm was used. For more details, see [5].
   >  <img src="https://user-images.githubusercontent.com/49620476/178982001-c5aa8d1d-f3e4-4d71-8a90-5d8984ea0f81.png" alt="image" width='400px' height='300px'>
 
 
@@ -45,9 +45,11 @@ The implementation was done in Python, using Numpy and Scikit-image.
 Three binary images were used as phantom, which were downloaded as .png format. Some processing was required, because of the fact that the read method creaded a three kernel. The images could be found under the .... directory.
 
 ## Results
-For the three images, noise was also applied and the results are presented in the following table:
+For the three images, noise was also applied. The difference between the original image and the reconstructed is presented.
+
+The accuracy for each image with the noise applied could be seen in the following table.
   > <img src="https://user-images.githubusercontent.com/49620476/178984443-8dbca430-736e-4d5d-b479-3a0b7034e9fb.png" alt="image" width='500px' height='300px'>
-The original images and the reconstructed one
+
 
 # Bibliography
 [1] A. Kadu and T. van Leeuwen, ‘A Convex Formulation for Binary Tomography’, IEEE Trans.Comput. Imaging, vol. 6, pp. 1–11, 2020, doi: [10.1109/TCI.2019.2898333](https://doi.org/10.1109/TCI.2019.2898333).
