@@ -20,7 +20,7 @@ Where:
 * 	A describes the projection geometry where a_ij is the length of the line segment of the i-th projection line through the j-th pixel
 * 	L = {l_0,l_1,…,l_c} is the set of possible intensity (assuming that  l_0<l_1<⋯<l_c)
 
-If we assume that L = {0,1} we arrive to the well-known model of binary tomography [4]
+If we assume that L = {0,1} we arrive to the well-known model of binary tomography [2]
 
 **Optimization Method**
 A possible way to solve the equation:
@@ -34,7 +34,7 @@ The first term ensures that we have an x satisfying the equation, at least appro
 # Approach & Results
 ## Simulated Annealing (SA)
 
-SA is a widely known method used in optimization problems. For this task, the following algorithm was used. For more details, see [5].
+SA is a widely known method used in optimization problems. For this task, the following algorithm was used. For more details, see [3].
   >  <img src="https://user-images.githubusercontent.com/49620476/178982001-c5aa8d1d-f3e4-4d71-8a90-5d8984ea0f81.png" alt="image" width='400px' height='300px'>
 
 
@@ -52,12 +52,9 @@ The error for each image with the noise applied could be seen in the following t
 
 
 # Bibliography
-[1] A. Kadu and T. van Leeuwen, ‘A Convex Formulation for Binary Tomography’, IEEE Trans.Comput. Imaging, vol. 6, pp. 1–11, 2020, doi: [10.1109/TCI.2019.2898333](https://doi.org/10.1109/TCI.2019.2898333).
 
-[2] N. Hantos, S. Iván, P. Balázs, and K. Palágyi, ‘Binary image reconstruction from a small number of projections and the morphological skeleton’, Ann Math Artif Intell, vol. 75, no. 1–2, pp. 195–216, Oct. 2015, doi: [10.1007/s10472-014-9440-8](https://doi.org/10.1007/s10472-014-9440-8).
+[1] W. Cai and L. Ma, ‘Comparison of approaches based on optimization and algebraic iteration for binary tomography’, Computer Physics Communications, vol. 181, no. 12, pp. 1974–1981, Dec. 2010, doi: [10.1016/j.cpc.2010.09.004](https://doi.org/10.1016/j.cpc.2010.09.004).
 
-[3] W. Cai and L. Ma, ‘Comparison of approaches based on optimization and algebraic iteration for binary tomography’, Computer Physics Communications, vol. 181, no. 12, pp. 1974–1981, Dec. 2010, doi: [10.1016/j.cpc.2010.09.004](https://doi.org/10.1016/j.cpc.2010.09.004).
+[2] L. Varga, P. Balázs, and A. Nagy, ‘Discrete tomographic reconstruction via adaptive weighting of gradient descents’, Computer Methods in Biomechanics and Biomedical Engineering: Imaging & Visualization, vol. 3, no. 2, pp. 101–109, Apr. 2015, doi: [10.1080/21681163.2013.853624](https://doi.org/10.1080/21681163.2013.853624).
 
-[4] L. Varga, P. Balázs, and A. Nagy, ‘Discrete tomographic reconstruction via adaptive weighting of gradient descents’, Computer Methods in Biomechanics and Biomedical Engineering: Imaging & Visualization, vol. 3, no. 2, pp. 101–109, Apr. 2015, doi: [10.1080/21681163.2013.853624](https://doi.org/10.1080/21681163.2013.853624).
-
-[5] Weber S., Nagy A., Schüle T., Schnörr C. and Kuba, A., ‘A Benchmark Evaluation of Large-Scale Optimization Approaches to Binary Tomography’. In: Kuba, A., Nyúl, L.G., Palágyi, K. (eds) Discrete Geometry for Computer Imagery. DGCI 2006. Lecture Notes in Computer Science, vol 4245. Springer, Berlin, Heidelberg, 206, https://doi.org/10.1007/11907350_13
+[3] Weber S., Nagy A., Schüle T., Schnörr C. and Kuba, A., ‘A Benchmark Evaluation of Large-Scale Optimization Approaches to Binary Tomography’. In: Kuba, A., Nyúl, L.G., Palágyi, K. (eds) Discrete Geometry for Computer Imagery. DGCI 2006. Lecture Notes in Computer Science, vol 4245. Springer, Berlin, Heidelberg, 206, https://doi.org/10.1007/11907350_13
